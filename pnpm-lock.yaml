@@ -8208,7 +8208,7 @@ packages:
     resolution: {integrity: sha512-TwEZ+X+yCJmYfL7TPUOcvBZ4QfoT5YenQiJuX//0th53DE6w0xxLEtfK3iyryQFddXuvkIk51EEgrJQ0WJkOmQ==}
 
   proxy-addr@2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/2d8c4487-4743-4ae3-be79-23088bbc1e68/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
 
   proxy-from-env@1.0.0:
@@ -8705,7 +8705,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.8.3:
-    resolution: {integrity: sha512-ObmnIF4hXNg1BqhnHmgbDETF8dLPCggZWBjkQfhZpbszZnYur5DUljTcCHii5LC3J5E0yeO/1LIMyH+UvHQgyw==}
+    resolution: {integrity: sha512-tzduk+KcqyTfhAPQlJE6XEWEqqA9b0o39b8oP5TCvcm4wXb16hJaIUh6sfNknKTxx2vid+6h9HsFiANzD3uuPA==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.3/01d3e2da-9e8e-47e4-8d13-3bf885f87c0a/7e947070-90ed-4a05-988b-19b2efa7e40f/shell-quote-1.8.3.tgz}
     engines: {node: '>= 0.4'}
 
   shelljs@0.10.0:
@@ -9171,7 +9171,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   tinypool@1.1.1:
-    resolution: {integrity: sha512-Zba82s87IFq9A9XmjiX5uZA/ARWDrB03OHlq+Vw1fSdt0I+4/Kutwy8BP4Y/y/aORMo61FQ0vIb5j44vSo5Pkg==}
+    resolution: {integrity: sha512-J2wdxWABm+znxybvwhRhbgIJN9s0iSRJRmvOGgANH4aaJVlmcR2AoEAmvjgxJQpxv9Zd2A0aKIx50liwwjgEuQ==, tarball: https://patch.socket.dev/patch/npm/tinypool/1.1.1/231516ed-c876-44cb-a0bc-3333948a0cdf/fa995b53-35a6-4156-9bd7-31b56636ac9f/tinypool-1.1.1.tgz}
     engines: {node: ^18.0.0 || >=20.0.0}
 
   tinyrainbow@2.0.0:
@@ -9858,7 +9858,7 @@ packages:
         optional: true
 
   websocket-driver@0.7.4:
-    resolution: {integrity: sha512-b17KeDIQVjvb0ssuSDF2cYXSg2iztliJ4B9WdsuB6J952qCPKmnVq4DyW5motImXHDC1cBT/1UezrJVsKw5zjg==}
+    resolution: {integrity: sha512-Nd8jaHu+CPJpXRCws1DgLegCunM+SYnj/74FKWfOXxoTW1uTu8yw8J3vW/KCUT7T1/bu7BPjAcgwvvhI3bGz4w==, tarball: https://patch.socket.dev/patch/npm/websocket-driver/0.7.4/41c9e08f-322c-47e4-96c3-f703b430231f/7d0ce30f-0cf4-47d7-b547-e81ec3ea2592/websocket-driver-0.7.4.tgz}
     engines: {node: '>=0.8.0'}
 
   websocket-extensions@0.1.4:
